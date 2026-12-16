@@ -1,3 +1,9 @@
 from django.shortcuts import render
 
-# Create your views here.
+from django.http import HttpResponse
+
+
+def home_view(request):
+
+    message = "Welcome Home"
+    return HttpResponse(message)
