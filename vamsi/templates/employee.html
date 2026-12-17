@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee</title>
+</head>
+<body>
+
+    <h1>Welcome Vamsi Gowda..</h1>
+    <hr>
+    <p>
+        A paragraph is a self-contained section of writing—usually one or more sentences starting on a new line—that develops a single idea, point, or speaker's dialogue. As a verb,
+        it means to divide text into paragraphs or to write paragraphs about a topic.
+    </p>
+    <hr>
+    <pre>
+         A paragraph is a self-contained section of writing—usually         one or more sentences starting on a new line—that develops a single idea, point, or speaker's dialogue. As a verb,
+        it means to       divide text into paragraphs or to write paragraphs about a topic.
+    </pre>
+    <hr>
+    <h2>Employee Details</h2>
+    <hr>
+    <h3>Employee Name : {{ ename }}</h3>
+    <h3>Employee Id : {{ Id }}</h3>
+    <h3>Employee City : {{ City }}</h3>
+    <hr>
+    {% if Id > 1%}
+        <h2>Welcome</h2>
+    {% else %}
+        <h2>Welcome to Django</h2>
+    {% endif %}
+
+
+</body>
+</html>

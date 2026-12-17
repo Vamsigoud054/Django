@@ -21,6 +21,6 @@ import vamsiapp
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('app/', include('vamsiapp.urls'))
+    path('templates/', include('vamsiapp.urls'))
 
 ]

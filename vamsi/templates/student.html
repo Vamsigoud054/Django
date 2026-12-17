@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Page</title>
+</head>
+    <body>
+        <h1>Student Details</h1>
+        <hr>
+        <h3>Name: {{name}}</h3>
+        <h3>Age: {{age}}</h3>
+        <h3>City: {{city}}</h3>
+        <h3>Height: {{height}}</h3>
+        <hr>
+        {% if height > 5 %}
+            <h2>Your Eligible</h2>
+        {% else %}
+            <h2>Not Eligible</h2>
+        {% endif %}
+    </body>
+</html>
